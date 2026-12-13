@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kris Alliah | Graphic Designer, Virtual Assistant, Researcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="logo" href="#top">kris.</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="tag"><span class="dot"></span> Open for freelance projects</p>
+      <h1>Kris Alliah</h1>
+      <p class="role"><span id="typed"></span><span class="caret"></span></p>
+      <p class="lead">I design sharp visuals, keep your day organized, and dig up the facts you need. Based in the Philippines, working worldwide.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Hire me on Fiverr</a>
+      </div>
+    </div>
+
+    <div class="hero-photo" id="tilt">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="frame">
+        <img src="pic.jpg" alt="Portrait of Kris Alliah" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="fallback">K</div>
+        <span class="scan"></span>
+      </div>
+      <span class="chip c1">Graphic design</span>
+      <span class="chip c2">Virtual assistance</span>
+      <span class="chip c3">Research</span>
+    </div>
+  </section>
+
+  <section id="about" class="block">
+    <h2>About me</h2>
+    <div class="about-grid">
+      <p>I'm a detail-oriented freelancer who enjoys turning rough ideas into clean, finished work. I make social media graphics, logos, and presentations, and I also support busy clients with email, scheduling, data entry, and well-sourced research.</p>
+      <ul class="stats">
+        <li><b data-count="2">0</b><span>years of experience</span></li>
+        <li><b data-count="3">0</b><span>core services</span></li>
+        <li><b data-count="24">0</b><span>hour reply goal</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="block">
+    <h2>What I do</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Graphic design</h3>
+        <p>Social media graphics, logos, posters, and presentation decks with a consistent look.</p>
+        <small>Canva, Photoshop, Illustrator</small>
+      </article>
+      <article class="card">
+        <h3>Virtual assistance</h3>
+        <p>Inbox and calendar management, data entry, and day-to-day admin handled on time.</p>
+        <small>Google Workspace, Microsoft Office, Notion</small>
+      </article>
+      <article class="card">
+        <h3>Research</h3>
+        <p>Online and market research, fact-checking, and clear summaries you can act on.</p>
+        <small>Reports, summaries, data gathering</small>
+      </article>
+    </div>
+  </section>
+
+  <section id="work" class="block">
+    <h2>Selected work</h2>
+    <p class="hint">Replace these tiles with your own designs: put each image in an <code>images</code> folder and set it as the tile's background in <code>style.css</code>.</p>
+    <div class="grid">
+      <figure class="tile t1"><figcaption>Social media pack</figcaption></figure>
+      <figure class="tile t2"><figcaption>Logo design</figcaption></figure>
+      <figure class="tile t3"><figcaption>Presentation deck</figcaption></figure>
+      <figure class="tile t4"><figcaption>Poster</figcaption></figure>
+      <figure class="tile t5"><figcaption>Research report</figcaption></figure>
+      <figure class="tile t6"><figcaption>Brand kit</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="contact" class="block contact">
+    <h2>Let's work together</h2>
+    <p>Send me your brief on Fiverr and I'll reply within 24 hours.</p>
+    <a class="btn primary" href="https://www.fiverr.com/krisalliah" target="_blank" rel="noopener">Message me on Fiverr</a>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Kris Alliah</footer>
+<script src="script.js"></script>
+</body>
+</html>
