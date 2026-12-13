@@ -1,3 +1,18 @@
+// Theme toggle (dark / light), remembered between visits
+const root = document.documentElement;
+const toggle = document.getElementById('themeToggle');
+const isLight = () => root.dataset.theme === 'light';
+function syncToggle() {
+  toggle.setAttribute('aria-pressed', isLight());
+  toggle.setAttribute('aria-label', isLight() ? 'Switch to dark theme' : 'Switch to light theme');
+}
+toggle.addEventListener('click', () => {
+  root.dataset.theme = isLight() ? 'dark' : 'light';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  syncToggle();
+});
+syncToggle();
+
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -64,8 +79,8 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 function draw() {
   ctx.clearRect(0, 0, W, H);
   const g = ctx.createRadialGradient(W * 0.75, H * 0.3, 0, W * 0.75, H * 0.3, W * 0.6);
-  g.addColorStop(0, 'rgba(138,99,255,.18)');
-  g.addColorStop(1, 'rgba(6,9,19,0)');
+  g.addColorStop(0, isLight() ? 'rgba(106,69,232,.12)' : 'rgba(138,99,255,.18)');
+  g.addColorStop(1, 'rgba(0,0,0,0)');
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, W, H);
 
@@ -75,12 +90,12 @@ function draw() {
     if (p.y < 0 || p.y > H) p.vy *= -1;
     ctx.beginPath();
     ctx.arc(p.x, p.y, 1.6, 0, 7);
-    ctx.fillStyle = 'rgba(77,227,255,.8)';
+    ctx.fillStyle = isLight() ? 'rgba(7,136,189,.8)' : 'rgba(77,227,255,.8)';
     ctx.fill();
     for (let j = i + 1; j < pts.length; j++) {
       const q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y);
       if (d < 130) {
-        ctx.strokeStyle = `rgba(138,99,255,${0.35 * (1 - d / 130)})`;
+        ctx.strokeStyle = `rgba(${isLight() ? '106,69,232' : '138,99,255'},${0.35 * (1 - d / 130)})`;
         ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
       }
     }

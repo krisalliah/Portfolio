@@ -8,18 +8,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
 
 <header class="nav">
   <a class="logo" href="#top">kris.</a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#work">Work</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="nav-right">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+      <span class="thumb">
+        <svg class="moon" viewBox="0 0 24 24" width="14" height="14" fill="#050814"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#050814" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="#050814"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+      </span>
+    </button>
+  </div>
 </header>
 
 <main id="top">
@@ -99,6 +108,7 @@
     <h2>Let's work together</h2>
     <p>Send me your brief on Fiverr and I'll reply within 24 hours.</p>
     <a class="btn primary" href="https://www.fiverr.com/krisalliah" target="_blank" rel="noopener">Message me on Fiverr</a>
+    <a class="mail" href="mailto:alliahkrisdaungcay@gmail.com">alliahkrisdaungcay@gmail.com</a>
   </section>
 </main>
 
